@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arquitectura Integral | Obra Privada</title>
+  <style>
+    :root {
+      --negro: #111111;
+      --gris-oscuro: #2a2a2a;
+      --gris-claro: #e6e6e6;
+      --blanco: #ffffff;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--gris-oscuro);
+      background-color: var(--blanco);
+    }
+    header {
+      background: var(--blanco);
+      padding: 30px 20px 15px;
+      text-align: center;
+      border-bottom: 1px solid var(--gris-claro);
+    }
+    header img {
+      max-width: 240px;
+    }
+    nav {
+      margin-top: 20px;
+    }
+    nav a {
+      margin: 0 14px;
+      text-decoration: none;
+      color: var(--gris-oscuro);
+      font-weight: 500;
+      font-size: 15px;
+    }
+    .hero {
+      padding: 90px 20px;
+      text-align: center;
+      background: linear-gradient(180deg, var(--gris-claro), var(--blanco));
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 1150px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 45px;
+      font-size: 34px;
+      color: var(--negro);
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+    .card {
+      background: var(--blanco);
+      padding: 35px 30px;
+      border: 1px solid var(--gris-claro);
+      border-radius: 14px;
+      text-align: center;
+    }
+    footer {
+      background: var(--negro);
+      color: #dddddd;
+      padding: 50px 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.jpg" alt="Arquitectura Integral">
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#constructor">Construcción</a>
+    <a href="#interventoria">Interventoría</a>
+    <a href="#licencias">Licencias</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero" id="inicio">
+  <h1>Arquitectura Integral</h1>
+  <p>Firma especializada en obra privada: construcción, interventoría independiente y gestión de licencias urbanísticas.</p>
+</div>
+
+<section id="constructor">
+  <h2>Construcción – Obra Privada</h2>
+  <div class="services">
+    <div class="card">Construcción de Vivienda y Comercio</div>
+    <div class="card">Remodelaciones Técnicas</div>
+    <div class="card">Presupuestos y Programación</div>
+  </div>
+</section>
+
+<section id="interventoria">
+  <h2>Interventoría para Obra Privada</h2>
+  <div class="services">
+    <div class="card">Control Técnico</div>
+    <div class="card">Seguimiento Contractual</div>
+    <div class="card">Control de Costos</div>
+  </div>
+</section>
+
+<section id="licencias">
+  <h2>Licencias y Gestión Urbana</h2>
+  <div class="services">
+    <div class="card">Licencias de Construcción</div>
+    <div class="card">Gestión ante Curaduría</div>
+    <div class="card">Asesoría Normativa</div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p style="text-align:center">
+    📍 Colombia<br>
+    📧 contacto@arquitecturaintegral.com<br>
+    📞 +57 300 000 0000
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Arquitectura Integral</p>
+  <p>Obra Privada · Interventoría · Licencias</p>
+</footer>
+
+</body>
+</html>
